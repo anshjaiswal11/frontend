@@ -483,7 +483,7 @@ export default function LandingPage() {
           }}>
             <Brain size={14} color="white" />
           </div>
-          <span style={{ fontWeight: 700, style: "'Space Grotesk', sans-serif" }}>
+          <span style={{ fontWeight: 700, fontFamily: "'Space Grotesk', sans-serif" }}>
             StudyMind<span style={{ color: "#6c63ff" }}>AI</span>
           </span>
         </div>

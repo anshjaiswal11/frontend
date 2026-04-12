@@ -35,7 +35,7 @@ export default function MindMapVis({ data }: MindMapProps) {
     // Initial center transform
     svg.call(zoom.transform, d3.zoomIdentity.translate(width / 4, height / 2).scale(0.8));
 
-    const root = d3.hierarchy(data);
+    const root = d3.hierarchy(data) as any;
     root.x0 = height / 2;
     root.y0 = 0;
 
@@ -44,8 +44,8 @@ export default function MindMapVis({ data }: MindMapProps) {
 
     // Add interactive expand/collapse
     let i = 0;
-    root.descendants().forEach((d: any, i) => {
-      d.id = i;
+    root.descendants().forEach((d: any, idx: number) => {
+      d.id = idx;
       d._children = d.children; // save children state
       // Optional: automatically collapse beyond depth 2 to keep it neat
       if (d.depth && d.depth >= 2) {
