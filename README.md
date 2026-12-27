@@ -1,10 +1,8 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# CiteWise study notebook
 
-## LPU study tutor
+[Open the notebook](https://citewise-lpu.vercel.app) or see [the workspace and deployment guide](NOTEBOOK.md). The root page and /notebook use the same subject-independent interface. The former landing page is at /welcome in the full checkout.
 
-[Open CiteWise](https://citewise-lpu.vercel.app) to search across courses, work through an example, practise explaining a topic and take a quick check. Missed topics enter a review queue. Correct responses schedule reviews after 1, 3, 7 and 14 days. Progress is saved per browser. The comparison feature checks topical similarity and cannot certify that an explanation is correct.
-
-The standalone Vercel release uses the same React pages as the full app. Run `node scripts/tutor.mjs` from this checkout, then `cd .tutor-build`, `npm install`, and `npm run build`. The generated project contains only the tutor and exam trends, with no account dependency. To publish the generated project run `vercel deploy --prod` from the linked build directory. Set `NEXT_PUBLIC_API_URL` before building to use a different inference service. The default points to the hosted [study API](https://citewise-lpu-inference.vercel.app/health).
+## Earlier tutor in the full checkout
 
 Open [the tutor](http://127.0.0.1:3000/lpu). It reads `GET /api/exams/lessons` and uses `POST /api/exams/match` when the backend enables local search. See `LPU_TUTOR.md` in the backend repository for setup and evaluation.
 
