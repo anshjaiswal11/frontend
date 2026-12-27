@@ -17,6 +17,7 @@ const NAV_ITEMS = [
   { href: "/study/flashcards", icon: <FileText size={18} />, label: "Flashcards" },
   { href: "/study/mindmap", icon: <Map size={18} />, label: "Mind Map" },
   { href: "/study/mcq", icon: <ClipboardList size={18} />, label: "MCQ Test" },
+  { href: "/exam-trends", icon: <TrendingUp size={18} />, label: "Exam Trends" },
   { href: "/study/theory", icon: <ClipboardList size={18} />, label: "Theory Q&A" },
   { href: "/study/doubt", icon: <MessageCircle size={18} />, label: "Doubt Solver" },
   { href: "/progress", icon: <TrendingUp size={18} />, label: "Progress" },

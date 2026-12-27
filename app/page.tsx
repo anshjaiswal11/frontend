@@ -123,6 +123,8 @@ export default function LandingPage() {
         </div>
 
         <div style={{ display: "flex", gap: 32, alignItems: "center" }}>
+          <Link href="/lpu" style={{ color: "#c4b5fd", textDecoration: "none", fontSize: "0.9rem" }}>LPU Tutor</Link>
+          <Link href="/exam-trends" style={{ color: "#c4b5fd", textDecoration: "none", fontSize: "0.9rem" }}>Exam Trends</Link>
           {["Features", "How It Works", "Pricing"].map(item => (
             <a key={item}
               href={`#${item.toLowerCase().replace(/ /g, "-")}`}

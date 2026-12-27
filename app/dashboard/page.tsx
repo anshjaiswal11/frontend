@@ -11,6 +11,8 @@ import { useStudyStore } from "../../lib/store";
 import { createClient } from "../../lib/supabase";
 
 const QUICK_ACTIONS = [
+  { href: "/lpu", icon: <Brain size={20} />, label: "LPU Tutor", color: "#a78bfa", desc: "Lessons & worked answers" },
+  { href: "/exam-trends", icon: <BarChart3 size={20} />, label: "Exam Trends", color: "#a78bfa", desc: "Past papers & practice" },
   { href: "/study/summary", icon: <BookOpen size={20} />, label: "Summary", color: "#6c63ff", desc: "Key points + page refs" },
   { href: "/study/flashcards", icon: <FileText size={20} />, label: "Flashcards", color: "#00d2ff", desc: "Flip & memorize" },
   { href: "/study/mindmap", icon: <Map size={20} />, label: "Mind Map", color: "#a855f7", desc: "Visual topic tree" },

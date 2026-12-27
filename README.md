@@ -1,5 +1,19 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## LPU study tutor
+
+[Open CiteWise](https://citewise-lpu.vercel.app) to search across courses, work through an example, practise explaining a topic and take a quick check. Missed topics enter a review queue. Correct responses schedule reviews after 1, 3, 7 and 14 days. Progress is saved per browser. The comparison feature checks topical similarity and cannot certify that an explanation is correct.
+
+The standalone Vercel release uses the same React pages as the full app. Run `node scripts/tutor.mjs` from this checkout, then `cd .tutor-build`, `npm install`, and `npm run build`. The generated project contains only the tutor and exam trends, with no account dependency. To publish the generated project run `vercel deploy --prod` from the linked build directory. Set `NEXT_PUBLIC_API_URL` before building to use a different inference service. The default points to the hosted [study API](https://citewise-lpu-inference.vercel.app/health).
+
+Open [the tutor](http://127.0.0.1:3000/lpu). It reads `GET /api/exams/lessons` and uses `POST /api/exams/match` when the backend enables local search. See `LPU_TUTOR.md` in the backend repository for setup and evaluation.
+
+## Exam Trends
+
+Open [the revision page](http://localhost:3000/exam-trends) to explore the public past-paper catalogue. Set `NEXT_PUBLIC_API_URL` to the backend origin, which defaults to `http://localhost:8000`. The page reads `GET /api/exams/catalogue`. No Supabase account is needed for this route. Revision checkmarks last until you leave or switch courses.
+
+The full app build needs `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_ANON_KEY`. See `EXAM_TRENDS.md` in the backend checkout for paper import, training, testing and deployment.
+
 ## Getting Started
 
 First, run the development server:
